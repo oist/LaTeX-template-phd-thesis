@@ -9,13 +9,13 @@ For questions regarding the format of the thesis, please reach out to the Examin
 
 ## layout
 
-| Folder | What it is |
+| Folder | Content |
 |---|---|
 | `Template/` | The empty starting point. **Copy this one** and write your thesis in it. |
 | `Examples/` | A complete thesis, kept so you can look up how something was done and copy the code across. |
 
 Both share the same `oist_thesis.cls`. `Template/oist_thesis.cls` is the source
-of truth; `generate_examples.sh` copies it into `Examples/` so the two can never
+of truth and `generate_examples.sh` copies it into `Examples/` so the two can never
 drift apart.
 
 `Template/MainText/chapter2.tex` is the guide to using the template, and it is
