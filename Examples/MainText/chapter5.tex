@@ -81,7 +81,7 @@ We now consider two atoms 1 and 2 with internal levels $\ket {e_i}$ and $\ket{g_
     \center
     \includegraphics[width=0.5\textwidth]{Images/chap5/setup.pdf}
     \caption[Schematic of the two-atom system, again]{Same but one line caption.}
-    \label{fig-setup}
+    \label{fig-setup-short}
 \end{figure}
 
 
@@ -180,7 +180,7 @@ Finally, the $n \rightarrow n+1$ transitions with $n\ge 2$ are written
 \prodsc{n,\pm}{W}{n+1,0_a} &=& -i  \sqrt{ \frac{n+1}{2n+1}} \,\frac{\alpha}{\lambda_n } \,\epsilon,\\
 \prodsc{n,\pm}{W}{n+1,0_b} &=& i  \sqrt{ \frac{n}{2n+1}} \,\frac{\alpha \Delta }{\lambda_n \lambda_{n+1} } \,\epsilon,\\
 \prodsc{n,\pm}{W}{n+1,\pm} &=&  -i \frac{\sqrt{n}}4 \,\frac{(\lambda_n+\lambda_{n+1})^2}{\lambda_n \lambda_{n+1}} \,\epsilon,\\
-\prodsc{n,\pm}{W}{n+1,\mp} &=&  -i \frac{\sqrt{n}}4 \,\frac{ (\lambda_n-\lambda_{n+1})^2}{\lambda_n \lambda_{n+1}}  \,\epsilon.\\
+\prodsc{n,\pm}{W}{n+1,\mp} &=&  -i \frac{\sqrt{n}}4 \,\frac{ (\lambda_n-\lambda_{n+1})^2}{\lambda_n \lambda_{n+1}}  \,\epsilon.
 \eea
 
 
@@ -232,7 +232,7 @@ There might still remain the possibility of a transition at $\omega=\omega_c$ if
 W^{(2)}_{0,(2,0_{b})} &=&  \sum_{j=\pm} \frac{\langle 2,0_b | W |1, j\rangle \langle 1,j | W |0\rangle}{\lambda^{(1,j)}-\omega}, \\
 &=&  \frac{ \prodsc{2,0_a}{W}{1,+}\prodsc{1,+}{W}{0} }{\omega_c-\omega + \lambda_1}+  \frac{ \prodsc{2,0_a}{W}{1,-}\prodsc{1,-}{W}{0} }{\omega_c-\omega + \lambda_1}, \\
 &=& -\sqrt{\frac{2}{3}} \frac{\alpha^2\epsilon^2}{\lambda_1^2 \lambda_2} \left( \frac{ 1}{\omega_c-\omega + \lambda_1}+  \frac{ 1}{\omega_c-\omega + \lambda_1} \right), \\
-&=& -\sqrt{\frac{2}{3}} \frac{\alpha^2\epsilon^2}{\lambda_1^2 \lambda_2} \frac{2( \omega_c-\omega)}{(\omega_c-\omega + \lambda_1)(\omega_c-\omega - \lambda_1)}, \\
+&=& -\sqrt{\frac{2}{3}} \frac{\alpha^2\epsilon^2}{\lambda_1^2 \lambda_2} \frac{2( \omega_c-\omega)}{(\omega_c-\omega + \lambda_1)(\omega_c-\omega - \lambda_1)},
 \eea
 which is always zero on the resonance condition $\omega=\omega_c$. Therefore no transition takes place at the atomic frequencies when they are identical.
 
@@ -247,8 +247,7 @@ In this section, we refine our analysis by using a more general, although numeri
 Here, we discuss the numerical methods used to calculate the following results. In order to obtain results as realistic as possible, we chose to give to our parameters values close to what has been used in recent circuit QED experiments, as in~\cite{Fin09}. The typical values we used are listed in Tab.~\ref{tab-values}, unless stated otherwise.
 
 \begin{table} \begin{center}
-        \caption{Numerical values of the model. }
-        \caption*{Numerical values used in the numerical processes, unless stated otherwise. }
+        \caption{Numerical values of the model. Numerical values used in the numerical processes, unless stated otherwise.}
         \begin{tabular}{c|c}
             Parameter    & Value ($\times 2 \pi$~MHz) \\ \hline \hline
             $\Delta$     & 0, 150                     \\
@@ -262,8 +261,7 @@ Here, we discuss the numerical methods used to calculate the following results. 
 
 
 \begin{table} \begin{center}
-        \caption{Other numerical values of the model. }
-        \caption*{Numerical values used in the numerical processes, unless stated otherwise. Totally different from the previous table}
+        \caption{Other numerical values of the model. Numerical values used in the numerical processes, unless stated otherwise. Totally different from the previous table.}
         \begin{tabular}{c|c}
             Parameter    & Value ($\times 2 \pi$~MHz) \\ \hline \hline
             $\Delta$     & 0, 150                     \\

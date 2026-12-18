@@ -1,0 +1,16 @@
+\cleardoublepage
+
+\vspace*{8cm}
+
+% A flushright block rather than \hfill, so the position of the dedication does
+% not depend on stray spaces around it. There is also no "parbox" environment in
+% LaTeX: \begin{parbox}...\end{parbox} only ever worked by accident, because
+% \endparbox happens to be undefined and therefore silently does nothing.
+\begin{flushright}
+	\begin{minipage}{0.6\textwidth}
+		\raggedleft
+
+		If desired, an optional and short dedication may be included here.
+
+	\end{minipage}
+\end{flushright}
