@@ -38,6 +38,7 @@ If the log still ends with "Rerun to get cross-references right", run
 `pdflatex Thesis.tex` once more. This happens when the citation numbers move a
 heading onto the next page, so the Contents needs one more run to catch up.
 
+
 ## line spacing
 
 There is one version of the thesis, and it is single spaced. The class option
